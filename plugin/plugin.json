@@ -1,0 +1,13 @@
+{
+  "name": "fpga-pilot",
+  "displayName": "FPGA-Pilot (Vivado Copilot)",
+  "version": "0.1.0",
+  "homepage": "https://github.com/whuim030224/fpga-pilot",
+  "repository": "https://github.com/whuim030224/fpga-pilot",
+  "description": "Open-source AI-driven FPGA development plugin for AMD/Xilinx Vivado: bundles the FPGA-Pilot MCP Server (22 tools for Tcl bridge control, fast xvlog/xsim verification, VCD waveform inspection, XDC voltage guardrails, timing/utilization parsing, and JTAG bring-up) and the fpga-vivado-copilot methodology skill.",
+  "suggestedPrompts": [
+    "Check my Vivado environment and available board profiles with FPGA-Pilot",
+    "Design a PWM breathing LED module in SystemVerilog, simulate with xsim, inspect the VCD waveform, and run Vivado synthesis",
+    "Analyze timing WNS/WHS and resource utilization on my active Vivado project"
+  ]
+}

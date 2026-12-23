@@ -1,0 +1,29 @@
+{
+  "board_id": "basys3",
+  "name": "Digilent Basys 3",
+  "vendor": "AMD/Xilinx",
+  "family": "Artix-7",
+  "part": "xc7a35tcpg236-1",
+  "clock_mhz": 100.0,
+  "clock_pin": "W5",
+  "clock_iostandard": "LVCMOS33",
+  "banks_vcco": {
+    "14": 3.3,
+    "16": 3.3,
+    "34": 3.3,
+    "35": 3.3
+  },
+  "pins": {
+    "W5": {"pin": "W5", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "clk", "signal_hint": "clk", "freq_mhz": 100.0},
+    "U18": {"pin": "U18", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "reset", "signal_hint": "btnC"},
+    "U16": {"pin": "U16", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[0]"},
+    "E19": {"pin": "E19", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[1]"},
+    "U19": {"pin": "U19", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[2]"},
+    "V19": {"pin": "V19", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[3]"},
+    "V17": {"pin": "V17", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[0]"},
+    "V16": {"pin": "V16", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[1]"},
+    "A18": {"pin": "A18", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "RsTx"},
+    "B18": {"pin": "B18", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "RsRx"}
+  },
+  "notes": "Popular university teaching board with 100MHz oscillator on W5 and 3.3V IO banks."
+}

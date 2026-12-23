@@ -1,0 +1,37 @@
+{
+  "board_id": "alientek_navigator_7020",
+  "name": "ALIENTEK Navigator V2 (ATK-DF7020P ZYNQ-7020, Schematic Verified)",
+  "vendor": "AMD/Xilinx",
+  "family": "Zynq-7000",
+  "part": "xc7z020clg400-2",
+  "clock_mhz": 50.0,
+  "clock_pin": "U18",
+  "clock_iostandard": "LVCMOS33",
+  "banks_vcco": {
+    "13": 3.3,
+    "34": 3.3,
+    "35": 3.3
+  },
+  "pins": {
+    "U18": {"pin": "U18", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "clk", "signal_hint": "sys_clk (50MHz PL_GCLK MRCC)", "freq_mhz": 50.0},
+    "N16": {"pin": "N16", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "reset", "signal_hint": "sys_rst_n (PL_RESET, active-low with 10K pull-up)"},
+    "L14": {"pin": "L14", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "key[0] (PL_KEY0, active-low with 10K pull-up)"},
+    "K16": {"pin": "K16", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "key[1] (PL_KEY1, active-low with 10K pull-up)"},
+    "H15": {"pin": "H15", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[0] (baseboard PL_LED0, active-high via 470R)"},
+    "L15": {"pin": "L15", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[1] (baseboard PL_LED1, active-high via 470R)"},
+    "J16": {"pin": "J16", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "core_led (core board red PL_LED, active-high via 330R)"},
+    "F16": {"pin": "F16", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "touch_key (AR101 TPAD capacitive touch)"},
+    "M14": {"pin": "M14", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "beep (active-high buzzer via S8050)"},
+    "K14": {"pin": "K14", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "uart2_rxd (RS232/RS485 RX)"},
+    "M15": {"pin": "M15", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "uart2_txd (RS232/RS485 TX)"},
+    "T19": {"pin": "T19", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "uart3_rx (ATK MODULE / P5 selectable CH340C)"},
+    "J15": {"pin": "J15", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "uart3_tx (ATK MODULE / P5 selectable CH340C)"},
+    "G14": {"pin": "G14", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "gbc_key (ATK MODULE KEY)"},
+    "N15": {"pin": "N15", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "gbc_led (ATK MODULE LED)"},
+    "E18": {"pin": "E18", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "iic1_scl (EEPROM/RTC/ES8388)"},
+    "F17": {"pin": "F17", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "inout", "signal_hint": "iic1_sda (EEPROM/RTC/ES8388)"},
+    "L16": {"pin": "L16", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "can_rx"},
+    "J14": {"pin": "J14", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "can_tx"}
+  },
+  "notes": "Verified against official ALIENTEK ATK-DF7010P_7020P (2025/4/24) & ZYNQ-CORE Rev 1.0 schematics and Excel pin table. Bank 13/34/35 VCCO = 3.3V (LVCMOS33). BOOT_CFG DIP: JTAG=(1:ON, 2:ON), QSPI=(1:ON, 2:OFF), SD=(1:OFF, 2:OFF). PL_LED0/1 and core PL_LED are active-high; PL_RESET/PL_KEY0/1 are active-low."
+}

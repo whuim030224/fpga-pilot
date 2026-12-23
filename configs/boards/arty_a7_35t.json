@@ -1,0 +1,36 @@
+{
+  "board_id": "arty_a7_35t",
+  "name": "Digilent Arty A7-35T",
+  "vendor": "AMD/Xilinx",
+  "family": "Artix-7",
+  "part": "xc7a35ticsg324-1L",
+  "clock_mhz": 100.0,
+  "clock_pin": "E3",
+  "clock_iostandard": "LVCMOS33",
+  "banks_vcco": {
+    "14": 3.3,
+    "15": 3.3,
+    "16": 3.3,
+    "34": 1.35,
+    "35": 3.3
+  },
+  "pins": {
+    "E3": {"pin": "E3", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "clk", "signal_hint": "CLK100MHZ", "freq_mhz": 100.0},
+    "C2": {"pin": "C2", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "reset", "signal_hint": "ck_rst_n"},
+    "H5": {"pin": "H5", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[0]"},
+    "J5": {"pin": "J5", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[1]"},
+    "T9": {"pin": "T9", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[2]"},
+    "T10": {"pin": "T10", "bank": 14, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[3]"},
+    "A8": {"pin": "A8", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[0]"},
+    "C11": {"pin": "C11", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[1]"},
+    "C10": {"pin": "C10", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[2]"},
+    "A10": {"pin": "A10", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[3]"},
+    "D9": {"pin": "D9", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "btn[0]"},
+    "C9": {"pin": "C9", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "btn[1]"},
+    "B9": {"pin": "B9", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "btn[2]"},
+    "B8": {"pin": "B8", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "btn[3]"},
+    "D10": {"pin": "D10", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "uart_rxd_out"},
+    "A9": {"pin": "A9", "bank": 16, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "uart_txd_in"}
+  },
+  "notes": "Bank 34 is dedicated to DDR3L at 1.35V; user GPIO/LED/UART pins use LVCMOS33."
+}

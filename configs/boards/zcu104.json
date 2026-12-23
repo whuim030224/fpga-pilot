@@ -1,0 +1,28 @@
+{
+  "board_id": "zcu104",
+  "name": "AMD ZCU104 Evaluation Board",
+  "vendor": "AMD/Xilinx",
+  "family": "Zynq UltraScale+ MPSoC",
+  "part": "xczu7ev-ffvc1156-2-e",
+  "clock_mhz": 125.0,
+  "clock_pin": "F23",
+  "clock_iostandard": "LVDS",
+  "banks_vcco": {
+    "66": 1.8,
+    "67": 1.8,
+    "68": 1.8,
+    "87": 3.3,
+    "88": 3.3
+  },
+  "pins": {
+    "F23": {"pin": "F23", "bank": 68, "iostandard": "LVDS", "vcco_v": 1.8, "direction": "clk", "signal_hint": "CLK_125_P", "freq_mhz": 125.0},
+    "E23": {"pin": "E23", "bank": 68, "iostandard": "LVDS", "vcco_v": 1.8, "direction": "clk", "signal_hint": "CLK_125_N", "freq_mhz": 125.0},
+    "D5": {"pin": "D5", "bank": 88, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "GPIO_LED_0"},
+    "D6": {"pin": "D6", "bank": 88, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "GPIO_LED_1"},
+    "A5": {"pin": "A5", "bank": 88, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "GPIO_LED_2"},
+    "B5": {"pin": "B5", "bank": 88, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "GPIO_LED_3"},
+    "B4": {"pin": "B4", "bank": 88, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "GPIO_PB_SW0"},
+    "C4": {"pin": "C4", "bank": 88, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "GPIO_PB_SW1"}
+  },
+  "notes": "HP banks (66/67/68) operate at max 1.8V! Never assign LVCMOS33 to HP bank pins."
+}

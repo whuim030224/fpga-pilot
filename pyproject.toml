@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpga-pilot"
+version = "0.1.0"
+description = "Open-source AI-driven FPGA development MCP server and extensible platform core for AMD/Xilinx Vivado and fast-loop HDL verification."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "FPGA-Pilot Contributors"}
+]
+keywords = ["fpga", "vivado", "mcp", "verilog", "systemverilog", "eda", "ai-agent"]
+dependencies = [
+    "mcp>=1.0.0",
+    "pydantic>=2.0.0",
+    "starlette>=0.27.0",
+    "uvicorn>=0.24.0",
+]
+
+[project.optional-dependencies]
+hardware = [
+    "pyserial>=3.5",
+]
+ssh = [
+    "paramiko>=2.8.0",
+]
+dev = [
+    "pytest>=7.0.0",
+    "httpx>=0.24.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/whuim030224/fpga-pilot"
+Repository = "https://github.com/whuim030224/fpga-pilot"
+Issues = "https://github.com/whuim030224/fpga-pilot/issues"
+
+[project.scripts]
+fpga-pilot = "fpga_pilot.cli:main"
+fpga-pilot-mcp = "fpga_pilot.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

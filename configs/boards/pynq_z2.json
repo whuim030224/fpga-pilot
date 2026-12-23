@@ -1,0 +1,27 @@
+{
+  "board_id": "pynq_z2",
+  "name": "TUL PYNQ-Z2",
+  "vendor": "AMD/Xilinx",
+  "family": "Zynq-7000",
+  "part": "xc7z020clg400-1",
+  "clock_mhz": 125.0,
+  "clock_pin": "H16",
+  "clock_iostandard": "LVCMOS33",
+  "banks_vcco": {
+    "13": 3.3,
+    "34": 3.3,
+    "35": 3.3
+  },
+  "pins": {
+    "H16": {"pin": "H16", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "clk", "signal_hint": "sysclk", "freq_mhz": 125.0},
+    "R14": {"pin": "R14", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[0]"},
+    "P14": {"pin": "P14", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[1]"},
+    "N16": {"pin": "N16", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[2]"},
+    "M14": {"pin": "M14", "bank": 34, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "out", "signal_hint": "led[3]"},
+    "M20": {"pin": "M20", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[0]"},
+    "M19": {"pin": "M19", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "sw[1]"},
+    "D19": {"pin": "D19", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "btn[0]"},
+    "D20": {"pin": "D20", "bank": 35, "iostandard": "LVCMOS33", "vcco_v": 3.3, "direction": "in", "signal_hint": "btn[1]"}
+  },
+  "notes": "Zynq-7020 board with 125MHz Ethernet PHY reference clock on H16 and PS/PL hybrid flow."
+}

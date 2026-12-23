@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "fpga-pilot": {
+      "command": "python",
+      "args": [
+        "-m",
+        "fpga_pilot",
+        "serve",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "FPGA_PILOT_WORKSPACE": "/path/to/your/fpga-workspace",
+        "FPGA_PILOT_BACKEND": "auto",
+        "FPGA_PILOT_TCL_HOST": "127.0.0.1",
+        "FPGA_PILOT_TCL_PORT": "9999"
+      }
+    }
+  }
+}
